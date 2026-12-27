@@ -3,11 +3,11 @@ plugins {
 }
 android {
     namespace = "com.example.mynotes"
-    compileSdk = 33
+    compileSdk = 35
     defaultConfig {
         applicationId = "com.example.mynotes"
-        minSdk = 16
-        targetSdk = 33
+        minSdk = 24
+        targetSdk = 35
         versionCode = 1
         versionName = "1.0"
     }
